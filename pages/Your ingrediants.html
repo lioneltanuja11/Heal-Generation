@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Ingredients - Heal Generation</title>
+    <link rel="stylesheet" href="../css/ingredients.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Your Ingredients - Home Remedies Finder</h1>
+            <p>Tell us what's in your kitchen and we'll suggest personalized remedies</p>
+        </header>
+
+        <!-- Health Issue Section -->
+        <section class="health-section">
+            <h2>How are you feeling today?</h2>
+            <input type="text" id="healthIssue" placeholder="e.g., cold, headache, stomach pain..."
+                class="health-input">
+            <div id="suggestions" class="suggestions"></div>
+        </section>
+
+        <!-- Ingredients Input Section -->
+        <section class="ingredients-section">
+            <h2>What ingredients do you have at home? 🍃</h2>
+            <div class="ingredients-grid" id="ingredientsContainer">
+                <!-- Dynamic ingredients boxes will be added here -->
+            </div>
+            <button class="add-btn" onclick="addIngredientBox()">+ Add Another Ingredient</button>
+        </section>
+
+        <!-- Allergies Section -->
+        <section class="allergies-section">
+            <h2>Any allergies or restrictions? ⚠️</h2>
+            <textarea id="allergies" placeholder="List any allergies (e.g., honey, nuts, dairy)..."
+                class="allergies-input"></textarea>
+        </section>
+
+        <!-- Action Buttons -->
+        <section class="actions-section">
+            <button class="remedy-btn" onclick="findRemedies()">✨ Your Remedy</button>
+            <button class="order-btn" onclick="showOrderOptions()">🍽️ Order Healthy Meal</button>
+        </section>
+
+        <!-- Results Section -->
+        <section id="resultsSection" class="results-section" style="display: none;">
+            <h2>Recommended Remedies for You</h2>
+            <div id="remedyResults" class="remedy-results"></div>
+        </section>
+
+        <!-- Order Section -->
+        <section id="orderSection" class="order-section" style="display: none;">
+            <h2>Order Healthy Meal 🍲</h2>
+            <div class="order-options">
+                <div class="order-card">
+                    <h3>Home-Cooked Meal</h3>
+                    <p>Fresh, homemade food by local chefs</p>
+                    <button onclick="orderMeal('homecooked')">Order Now - ₹199</button>
+                </div>
+                <div class="order-card">
+                    <h3>Dietician Meal Plan</h3>
+                    <p>Customized by nutrition experts</p>
+                    <button onclick="orderMeal('dietician')">Order Now - ₹299</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="../js/ingredients.js"></script>
+</body>
+
+</html>

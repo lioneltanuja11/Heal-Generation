@@ -1,0 +1,78 @@
+{
+    "remedies": [
+        {
+            "id": 1,
+            "health_issue": "cold",
+            "symptoms": [
+                "cough",
+                "sore throat",
+                "runny nose",
+                "congestion"
+            ],
+            "ingredients": [
+                "ginger",
+                "honey",
+                "lemon",
+                "turmeric",
+                "garlic",
+                "tulsi"
+            ],
+            "remedy": "Ginger-Honey Tea: Boil 1 inch ginger in 2 cups water for 10 mins. Add 1 tsp honey and lemon juice. Drink warm.",
+            "benefits": "Relieves congestion, boosts immunity, soothes throat",
+            "allergies": [
+                "ginger",
+                "honey"
+            ],
+            "prep_time": "15 mins",
+            "difficulty": "easy"
+        },
+        {
+            "id": 2,
+            "health_issue": "headache",
+            "symptoms": [
+                "head pain",
+                "migraine",
+                "tension"
+            ],
+            "ingredients": [
+                "peppermint",
+                "lavender",
+                "ginger",
+                "cinnamon",
+                "cloves"
+            ],
+            "remedy": "Peppermint Tea: Steep fresh peppermint leaves in hot water for 5 mins. Add honey if desired.",
+            "benefits": "Reduces headache, relaxes muscles",
+            "allergies": [
+                "peppermint"
+            ],
+            "prep_time": "10 mins",
+            "difficulty": "easy"
+        },
+        {
+            "id": 3,
+            "health_issue": "indigestion",
+            "symptoms": [
+                "stomach pain",
+                "bloating",
+                "gas",
+                "heartburn"
+            ],
+            "ingredients": [
+                "ginger",
+                "fennel",
+                "cumin",
+                "mint",
+                "coriander"
+            ],
+            "remedy": "Ajwain Water: Boil 1 tsp ajwain seeds in water. Strain and drink warm.",
+            "benefits": "Aids digestion, reduces bloating",
+            "allergies": [
+                "fennel",
+                "cumin"
+            ],
+            "prep_time": "10 mins",
+            "difficulty": "easy"
+        }
+    ]
+}

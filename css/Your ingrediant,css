@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #7f8c8d;
+}
+
+/* Health Section */
+.health-section {
+    margin-bottom: 30px;
+}
+
+.health-input {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #bdc3c7;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* Ingredients Grid */
+.ingredients-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.ingredient-box {
+    position: relative;
+}
+
+.ingredient-input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #3498db;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.remove-btn {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.add-btn {
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Allergies Section */
+.allergies-input {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #f39c12;
+    border-radius: 10px;
+    margin-top: 10px;
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* Action Buttons */
+.actions-section {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.remedy-btn,
+.order-btn {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.remedy-btn {
+    background: #e74c3c;
+    color: white;
+}
+
+.order-btn {
+    background: #3498db;
+    color: white;
+}
+
+.remedy-btn:hover,
+.order-btn:hover {
+    transform: translateY(-2px);
+}
+
+/* Results Section */
+.remedy-card {
+    background: #ecf0f1;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 15px 0;
+    border-left: 5px solid #27ae60;
+}
+
+.remedy-card h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.benefits {
+    background: #d5f5e3;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 10px 0;
+}
+
+/* Order Section */
+.order-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.order-card {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid #bdc3c7;
+}
+
+.order-card button {
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.suggestions {
+    margin-top: 10px;
+}
+
+.suggestion-item {
+    padding: 5px 10px;
+    background: #ecf0f1;
+    margin: 2px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: inline-block;
+}
